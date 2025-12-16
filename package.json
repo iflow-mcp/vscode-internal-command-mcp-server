@@ -1,5 +1,5 @@
 {
-    "name": "vscode-internal-command-mcp-server",
+    "name": "@iflow-mcp/vscode-internal-command-mcp-server",
     "displayName": "🕹️ VSCode Internal Command MCP Server",
     "description": "VSCode extension that runs as MCP server to execute internal commands",
     "repository": "https://github.com/bestk/vscode-internal-command-mcp-server",
